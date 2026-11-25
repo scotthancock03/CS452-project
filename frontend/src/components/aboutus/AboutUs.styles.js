@@ -1,0 +1,68 @@
+export const styles = {
+  container: {
+    width: '100%',
+    maxWidth: '100%',
+    minWidth: 0,
+    flexGrow: 1,
+    display: 'flex',
+    flexDirection: 'column',
+    bgcolor: '#F8FAFC',
+    overflowX: 'hidden',
+  },
+  paper: {
+    width: '100%',
+    flexGrow: 1,
+    borderRadius: 0,
+    boxShadow: 'none',
+    bgcolor: '#fff',
+    py: 'clamp(16px, 2.5vw, 28px)',
+    px: 'clamp(16px, 4vw, 32px)',
+  },
+  contentWrapper: {
+    maxWidth: 820,
+    mx: 'auto',
+    width: '100%',
+    minWidth: 0,
+  },
+  title: {
+    fontWeight: 700,
+    color: '#132238',
+    fontSize: 'clamp(1.5rem, 3.5vw, 1.9rem)',
+    textAlign: 'center',
+    mb: 0.75,
+  },
+  subtitle: {
+    color: '#475569',
+    fontSize: 'clamp(0.9rem, 2.2vw, 1rem)',
+    lineHeight: 1.55,
+    textAlign: 'center',
+    mb: 2,
+  },
+  divider: {
+    borderColor: '#B8D2F5',
+    mb: 2,
+  },
+  sectionCard: {
+    bgcolor: '#F8FAFC',
+    border: '1px solid #E2E8F0',
+    borderLeft: '4px solid #1877F2',
+    borderRadius: 1.5,
+    p: 'clamp(12px, 2vw, 16px)',
+    mb: 1.5,
+    '&:last-of-type': {
+      mb: 0,
+    },
+  },
+  sectionTitle: {
+    fontWeight: 700,
+    color: '#132238',
+    fontSize: 'clamp(1rem, 2.2vw, 1.1rem)',
+    mb: 0.5,
+  },
+  sectionBody: {
+    color: '#334155',
+    fontSize: 'clamp(0.875rem, 2vw, 0.95rem)',
+    lineHeight: 1.55,
+    m: 0,
+  },
+};

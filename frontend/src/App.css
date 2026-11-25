@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+}
+
+.App {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+}
+
+/* -------------------------------------------------------- */
+/* About Us Page */
+.About-Us {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 24px);
+  text-align: left;
+}
+
+.About-Us h2 {
+  text-align: center;
+}
+
+.About-Us h3,
+.About-Us p {
+  text-align: left;
+  margin-bottom: 2%;
+}
